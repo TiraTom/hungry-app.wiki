@@ -1,4 +1,4 @@
-app/helpers/xxx_helper.rb内で作成したメソッドをxxx_controller.rbで読み込もうと思ったらmethod not found的なエラーが出た！
+app/helpers/xxx_helper.rb内で作成したメソッドをxxx_controller.rbで読み込もうと思ったらmethod not found的なエラーが出た！<br>
 ⇒app/controllers/xxx_controller.rb内において、ヘルパーとの結び付けを記してあげる必要がある
 ```
 class XxxController < ApplicationController
